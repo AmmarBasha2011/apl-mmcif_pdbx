@@ -1,20 +1,20 @@
 {
-  "name": "mmcif_pdbx",
-  "package": "mmcif-pdbx",
-  "version": "1.0.0",
-  "title": "مكتبة mmcif_pdbx — مكتبة pdbx للغة APL للغة APL",
-  "description": "مكتبة pdbx للغة APL. كلمات عربية للغة APL تلف حزمة pdbx.",
-  "entry": "mmcif_pdbx_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "mmcif-pdbx"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "mmcif_pdbx"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-mmcif_pdbx"
+ "name": "mmcif_pdbx",
+ "package": "mmcif-pdbx",
+ "version": "1.0.0",
+ "title": "مكتبة mmcif_pdbx للغة APL",
+ "description": "مكتبة pdbx للغة APL. كلمات عربية للغة APL تلف حزمة pdbx.",
+ "entry": "mmcif_pdbx_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "mmcif-pdbx"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "mmcif_pdbx"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-mmcif_pdbx"
 }
